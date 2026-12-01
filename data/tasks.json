@@ -1,0 +1,241 @@
+{
+  "store": "Nordic Gear AB",
+  "currency": "SEK",
+  "lastUpdated": "2026-11-30T12:00:00Z",
+  "products": [
+    {
+      "id": 1,
+      "sku": "NG-HP-001",
+      "name": "Trådlösa hörlurar Pro",
+      "category": "elektronik",
+      "brand": "Soundwave",
+      "price": 1499,
+      "discountPercent": 15,
+      "inStock": true,
+      "stock": 42,
+      "rating": { "average": 4.6, "count": 318 },
+      "tags": ["bluetooth", "brusreducering", "bestseller"],
+      "specs": { "batteryHours": 30, "weightGrams": 250, "color": "svart", "wireless": true },
+      "variants": [
+        { "color": "svart", "stock": 30 },
+        { "color": "vit", "stock": 12 }
+      ],
+      "supplier": { "name": "Soundwave Nordic", "country": "Sverige", "deliveryDays": 2 },
+      "createdAt": "2025-03-14T09:30:00Z"
+    },
+    {
+      "id": 2,
+      "sku": "NG-KB-002",
+      "name": "Mekaniskt tangentbord",
+      "category": "elektronik",
+      "brand": "KeyCraft",
+      "price": 1199,
+      "discountPercent": 0,
+      "inStock": true,
+      "stock": 18,
+      "rating": { "average": 4.8, "count": 512 },
+      "tags": ["gaming", "rgb", "svensk-layout"],
+      "specs": { "switchType": "brown", "layout": "SE", "weightGrams": 980, "wireless": false },
+      "variants": [
+        { "switchType": "brown", "stock": 10 },
+        { "switchType": "red", "stock": 8 }
+      ],
+      "supplier": { "name": "KeyCraft GmbH", "country": "Tyskland", "deliveryDays": 5 },
+      "createdAt": "2024-11-02T14:00:00Z"
+    },
+    {
+      "id": 3,
+      "sku": "NG-JK-003",
+      "name": "Vinterjacka Arctic",
+      "category": "kläder",
+      "brand": "Fjällform",
+      "price": 2899,
+      "discountPercent": 30,
+      "inStock": true,
+      "stock": 7,
+      "rating": { "average": 4.3, "count": 89 },
+      "tags": ["vinter", "vattentät", "rea"],
+      "specs": { "material": "polyester", "waterproofMm": 10000, "gender": "unisex" },
+      "variants": [
+        { "size": "S", "stock": 0 },
+        { "size": "M", "stock": 3 },
+        { "size": "L", "stock": 4 },
+        { "size": "XL", "stock": 0 }
+      ],
+      "supplier": { "name": "Fjällform AB", "country": "Sverige", "deliveryDays": 1 },
+      "createdAt": "2025-09-20T08:15:00Z"
+    },
+    {
+      "id": 4,
+      "sku": "NG-MG-004",
+      "name": "Kaffemugg keramik",
+      "category": "hem",
+      "brand": "Lerverket",
+      "price": 149,
+      "discountPercent": 0,
+      "inStock": false,
+      "stock": 0,
+      "rating": { "average": 4.1, "count": 54 },
+      "tags": ["kök", "handgjord"],
+      "specs": { "volumeMl": 350, "dishwasherSafe": true, "material": "stengods" },
+      "variants": [],
+      "supplier": { "name": "Lerverket", "country": "Sverige", "deliveryDays": 7 },
+      "createdAt": "2023-06-01T10:00:00Z"
+    },
+    {
+      "id": 5,
+      "sku": "NG-SH-005",
+      "name": "Löparskor Trail X",
+      "category": "sport",
+      "brand": "Stride",
+      "price": 1349,
+      "discountPercent": 10,
+      "inStock": true,
+      "stock": 25,
+      "rating": { "average": 4.4, "count": 203 },
+      "tags": ["löpning", "terräng"],
+      "specs": { "dropMm": 6, "weightGrams": 290, "goreTex": true },
+      "variants": [
+        { "size": 40, "stock": 5 },
+        { "size": 42, "stock": 10 },
+        { "size": 44, "stock": 10 }
+      ],
+      "supplier": { "name": "Stride Sports", "country": "Norge", "deliveryDays": 3 },
+      "createdAt": "2025-01-10T12:45:00Z"
+    },
+    {
+      "id": 6,
+      "sku": "NG-LP-006",
+      "name": "Bärbar dator 14\"",
+      "category": "elektronik",
+      "brand": "Lumen",
+      "price": 12990,
+      "discountPercent": 5,
+      "inStock": true,
+      "stock": 4,
+      "rating": { "average": 4.7, "count": 1024 },
+      "tags": ["laptop", "student", "bestseller"],
+      "specs": { "ramGb": 16, "storageGb": 512, "screenInches": 14, "weightGrams": 1350, "wireless": true },
+      "variants": [
+        { "ramGb": 16, "storageGb": 512, "stock": 3 },
+        { "ramGb": 32, "storageGb": 1024, "stock": 1 }
+      ],
+      "supplier": { "name": "Lumen Computers", "country": "Taiwan", "deliveryDays": 10 },
+      "createdAt": "2026-02-28T16:20:00Z"
+    },
+    {
+      "id": 7,
+      "sku": "NG-BK-007",
+      "name": "JavaScript för nybörjare",
+      "category": "böcker",
+      "brand": "Kodförlaget",
+      "price": 399,
+      "discountPercent": 0,
+      "inStock": true,
+      "stock": 60,
+      "rating": { "average": 3.9, "count": 12 },
+      "tags": ["programmering", "utbildning"],
+      "specs": { "pages": 412, "language": "svenska", "format": "pocket" },
+      "variants": [
+        { "format": "pocket", "stock": 40 },
+        { "format": "e-bok", "stock": null }
+      ],
+      "supplier": { "name": "Kodförlaget", "country": "Sverige", "deliveryDays": 2 },
+      "createdAt": "2024-08-05T07:00:00Z"
+    },
+    {
+      "id": 8,
+      "sku": "NG-LA-008",
+      "name": "Skrivbordslampa LED",
+      "category": "hem",
+      "brand": "Ljusa",
+      "price": 549,
+      "discountPercent": 20,
+      "inStock": true,
+      "stock": 15,
+      "rating": { "average": 4.0, "count": 77 },
+      "tags": ["belysning", "kontor", "rea"],
+      "specs": { "watt": 8, "dimmable": true, "colorTempK": [2700, 4000, 6500] },
+      "variants": [
+        { "color": "svart", "stock": 9 },
+        { "color": "ek", "stock": 6 }
+      ],
+      "supplier": { "name": "Ljusa Design", "country": "Danmark", "deliveryDays": 4 },
+      "createdAt": "2025-05-17T11:10:00Z"
+    },
+    {
+      "id": 9,
+      "sku": "NG-YM-009",
+      "name": "Yogamatta Grip",
+      "category": "sport",
+      "brand": "Balans",
+      "price": 449,
+      "discountPercent": 0,
+      "inStock": false,
+      "stock": 0,
+      "rating": { "average": 0, "count": 0 },
+      "tags": [],
+      "specs": { "thicknessMm": 6, "lengthCm": 183, "material": "TPE" },
+      "variants": [],
+      "supplier": null,
+      "createdAt": "2026-11-25T09:00:00Z"
+    },
+    {
+      "id": 10,
+      "sku": "NG-BP-010",
+      "name": "Ryggsäck Commuter 25L",
+      "category": "kläder",
+      "brand": "Fjällform",
+      "price": 899,
+      "discountPercent": 0,
+      "inStock": true,
+      "stock": 33,
+      "rating": { "average": 4.5, "count": 141 },
+      "tags": ["vardag", "laptopfack", "vattentät"],
+      "specs": { "volumeL": 25, "laptopInches": 15, "weightGrams": 720 },
+      "variants": [
+        { "color": "grå", "stock": 20 },
+        { "color": "grön", "stock": 13 }
+      ],
+      "supplier": { "name": "Fjällform AB", "country": "Sverige", "deliveryDays": 1 },
+      "createdAt": "2024-04-22T13:30:00Z"
+    },
+    {
+      "id": 11,
+      "sku": "NG-MS-011",
+      "name": "Ergonomisk mus",
+      "category": "elektronik",
+      "brand": "KeyCraft",
+      "price": 699,
+      "discountPercent": 25,
+      "inStock": true,
+      "stock": 2,
+      "rating": { "average": 4.2, "count": 266 },
+      "tags": ["kontor", "ergonomi", "rea"],
+      "specs": { "dpi": 4000, "buttons": 6, "wireless": true, "batteryHours": null },
+      "variants": [
+        { "hand": "höger", "stock": 2 },
+        { "hand": "vänster", "stock": 0 }
+      ],
+      "supplier": { "name": "KeyCraft GmbH", "country": "Tyskland", "deliveryDays": 5 },
+      "createdAt": "2025-10-03T15:00:00Z"
+    },
+    {
+      "id": 12,
+      "sku": "NG-TP-012",
+      "name": "Tekanna glas 1L",
+      "category": "hem",
+      "brand": "Lerverket",
+      "price": 329,
+      "discountPercent": 0,
+      "inStock": true,
+      "stock": 11,
+      "rating": { "average": 4.9, "count": 38 },
+      "tags": ["kök", "te"],
+      "specs": { "volumeMl": 1000, "dishwasherSafe": false, "material": "borosilikatglas" },
+      "variants": [],
+      "supplier": { "name": "Lerverket", "country": "Sverige", "deliveryDays": 7 },
+      "createdAt": "2026-01-19T10:40:00Z"
+    }
+  ]
+}
